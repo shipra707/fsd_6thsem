@@ -1,13 +1,20 @@
 {
-  "name": "day_05",
+  "name": "fsd_6th_sem",
   "version": "1.0.0",
-  "description": "",
   "main": "index.js",
-  "type":"module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shipra707/fsd_6thsem.git"
+  },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shipra707/fsd_6thsem/issues"
+  },
+  "homepage": "https://github.com/shipra707/fsd_6thsem#readme",
+  "description": ""
 }
